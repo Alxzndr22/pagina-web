@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarjeta de Presentación</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;z
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-image: radial-gradient(#ccc 1px, transparent 1px);
+      background-size: 30px 30px;
+    }
+
+    .card {
+      background: #fff;
+      border: 2px solid #DFE0ED;
+      border-radius: 12px;
+      padding: 30px;
+      display: flex;
+      align-items: flex-start;
+      gap: 25px;
+      width: 750px;
+      max-width: 90%;
+      position: relative;
+      box-shadow: 6px 6px 6px #DFE0ED;
+      overflow: visible;
+    }
+
+    /* --- Imagen perfil lado izquierdo --- */
+    .profile {
+      flex: 0 0 180px;
+      text-align: center;
+    }
+
+    .profile img {
+      width: 170px;
+      height: 170px;
+      border-radius: 18px; /* bordes ovalados */
+      border: 3px solid #ddd;
+      object-fit: cover;
+    }
+
+    /* --- Texto de presentación --- */
+    .info {
+      flex: 1;
+      padding-right: 130px; /* deja espacio para que no tape la decorativa */
+    }
+
+    .info h2 {
+      font-size: 1.8em;
+      margin: 5px 0;
+      font-weight: bold;
+      color: #222;
+    }
+
+    .info p {
+      font-size: 1em;
+      line-height: 1.5em;
+      color: #555;
+      margin: 10px 0;
+    }
+
+    /* --- Redes sociales --- */
+    .social {
+      margin-top: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .social a {
+      text-decoration: none;
+      color: #333;
+      background: #;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 0.9em;
+      border: 1px solid #ddd;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .social a:hover {
+      background: #808FFF;
+      color: #fff;
+    }
+
+    /* --- Imagen decorativa estilo collage --- */
+    .corner-img {
+      position: absolute;
+      bottom: -25px;
+      right: -25px;
+      width: 140px;
+      height: auto;
+      border: 6px solid #fff;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      transform: rotate(-3deg);
+      border-radius: 10px;
+      background: #fff;
+      z-index: 1;
+    }
+
+    /* --- Masking tape arriba de la imagen decorativa --- */
+    .corner-img::before {
+      content: "";
+      position: absolute;
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 80px;
+      height: 25px;
+      background: rgba(250, 250, 200, 0.8); /* cinta */
+      border: 1px solid #ddd;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+      clip-path: polygon(5% 10%, 95% 0%, 100% 90%, 0% 100%);
+    }
+
+    /* --- Estrellitas decorativas --- */
+    .star {
+      position: absolute;
+      background: #808FFF;
+      clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 
+                        68% 57%, 79% 91%, 50% 70%, 
+                        21% 91%, 32% 57%, 2% 35%, 
+                        39% 35%);
+      width: 20px;
+      height: 20px;
+      opacity: 0.6;
+    }
+
+    .star1 { top: 12px; left: 12px; }
+    .star2 { top: 20px; right: 30px; }
+    .star3 { bottom: 80px; left: 40px; }
+    .star4 { bottom: 150px; right: 60px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Estrellitas -->
+    <div class="star star1"></div>
+    <div class="star star2"></div>
+    <div class="star star3"></div>
+    <div class="star star4"></div>
+
+    <!-- Perfil -->
+    <div class="profile">
+      <img src="https://i.pinimg.com/736x/bd/49/c2/bd49c2e5ca6578036862218fc4a2ee51.jpg" alt="Foto de perfil">
+    </div>
+
+    <!-- Info -->
+    <div class="info">
+      <h2>Alexander Manuel Mamani H.&nbsp;</h2>
+      <p> Editor de videos y Estudiante en Diseño Gráfico Digital. 18 años. Me interesa el branding, la ilustración,&nbsp;la creatividad aplicada al diseño y los gatos.&nbsp;</p>
+      <p>Contacto: Alexmamani11910@gmail.com &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+      <!-- Redes -->
+      <div class="social">
+        <a href="https://www.canva.com/design/DAGOmC7kGKE/EdeiRuB3MzVJN_CATfPIAA/view?utm_content=DAGOmC7kGKE&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he8e786dab1">Portafolio</a>
+        <a href="https://www.instagram.com/alxzndr22_/">Instagram</a>
+        <a href="https://x.com/alxzndr_504/with_replies">Twitter</a>
+        <a href="https://www.facebook.com/profile.php?id=61572397124489">Facebook</a>
+		<a href="https://www.youtube.com">Youtube</a>
+	    <a href="https://discord.com/login?redirect_to=%2Flogin%3Fredirect_to%3D%252Fchannels%252F%2540me">Discord</a>
+      </div>
+    </div>
+
+    <!-- Imagen decorativa esquina -->
+    <img class="corner-img" src="https://media.tenor.com/nsGNQy4ZMjEAAAAj/gato-guitarra.gif" alt="Imagen decorativa">
+  </div>
+</body>
+</html>
